@@ -891,3 +891,11 @@ button { font-family: inherit; cursor: pointer; }
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* DyangoTech: cabecera compacta */
+@media (max-width: 399px) {
+  .header-inner .brand-mark { display: none; }
+  .header-inner .brand-name { font-size: 1rem; }
+  .header-inner .header-actions { gap: 6px; }
+  .header-inner .header-cta { padding: 10px 9px; }
+}
